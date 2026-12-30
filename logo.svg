@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 118" fill="white">
+  <title>MOON+</title>
+  <g transform="translate(22 3) skewX(-11)" fill-rule="evenodd">
+    <path d="M0 112V0H44L64 58 86 0H129V112H98V45L75 112H51L31 45V112Z"/>
+    <path id="o" d="M174 0H213Q249 0 249 37V75Q249 112 213 112H174Q138 112 138 75V37Q138 0 174 0ZM183 28Q172 28 172 40V72Q172 84 183 84H204Q215 84 215 72V40Q215 28 204 28Z"/>
+    <use href="#o" x="120"/>
+    <path d="M378 112V0H412L455 59V0H488V112H456L411 51V112Z"/>
+    <path d="M514 0H531V17H548V34H531V51H514V34H497V17H514Z" transform="translate(-1 0) scale(.973 1) translate(15 0)"/>
+  </g>
+</svg>
